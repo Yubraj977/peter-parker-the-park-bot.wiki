@@ -1,4 +1,4 @@
-<table><tr><td width="1000" align="center">
+<table><tr><td width="100%" align="center">
 
 <br>
 
@@ -20,7 +20,7 @@
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>01 / 10</kbd>
 
@@ -41,7 +41,7 @@
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>02 / 10</kbd>
 
@@ -69,7 +69,7 @@
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>03 / 10</kbd>
 
@@ -77,18 +77,18 @@
 
 <table>
 <tr><th>Step</th><th>What happens</th><th>Code</th></tr>
-<tr><td><h3>📷 See</h3></td><td><h3>Take a photo of the lot every 5 seconds</h3></td><td><code>main.py</code></td></tr>
-<tr><td><h3>✂️ Cut</h3></td><td><h3>Cut the photo into 10 spot pictures</h3></td><td><code>spots.py</code></td></tr>
-<tr><td><h3>🧠 Decide</h3></td><td><h3>A neural network labels each spot empty or taken</h3></td><td><code>cnn_tabletop.keras</code></td></tr>
-<tr><td><h3>📄 Share</h3></td><td><h3>Save the result to status.json</h3></td><td><code>main.py</code></td></tr>
-<tr><td><h3>💬 Answer</h3></td><td><h3>A chatbot reads it and answers in plain English</h3></td><td><code>mcp/server.py</code></td></tr>
+<tr><td><h3>📷 See</h3></td><td><h3>Take a photo of the lot every 5 seconds</h3></td><td><sub><code>main.py</code></sub></td></tr>
+<tr><td><h3>✂️ Cut</h3></td><td><h3>Cut the photo into 10 spot pictures</h3></td><td><sub><code>spots.py</code></sub></td></tr>
+<tr><td><h3>🧠 Decide</h3></td><td><h3>A neural network labels each spot empty or taken</h3></td><td><sub><code>cnn_tabletop.keras</code></sub></td></tr>
+<tr><td><h3>📄 Share</h3></td><td><h3>Save the result to status.json</h3></td><td><sub><code>main.py</code></sub></td></tr>
+<tr><td><h3>💬 Answer</h3></td><td><h3>A chatbot reads it and answers in plain English</h3></td><td><sub><code>mcp/server.py</code></sub></td></tr>
 </table>
 
 </td></tr></table>
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>04 / 10</kbd>
 
@@ -116,7 +116,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>05 / 10</kbd>
 
@@ -137,7 +137,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>06 / 10</kbd>
 
@@ -162,7 +162,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>07 / 10</kbd>
 
@@ -195,7 +195,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000" align="center">
+<table><tr><td width="100%" align="center">
 
 <kbd>08 / 10</kbd>
 
@@ -214,7 +214,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>09 / 10</kbd>
 
@@ -229,7 +229,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000">
+<table><tr><td width="100%">
 
 <kbd>10 / 10</kbd>
 
@@ -247,7 +247,7 @@ spot picture → [Conv] → [Pool] → [Conv] → [Pool] → [Dense] → empty /
 
 <br>
 
-<table><tr><td width="1000" align="center">
+<table><tr><td width="100%" align="center">
 
 <br><br>
 
